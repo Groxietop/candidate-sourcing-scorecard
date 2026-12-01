@@ -92,7 +92,7 @@
       "name": "morluto",
       "profile_url": "https://github.com/morluto",
       "qualified": true,
-      "score": 63.1,
+      "score": 63.2,
       "source": "github"
     },
     "gh:nvbn": {
@@ -159,6 +159,6 @@
       "source": "github"
     }
   },
-  "generated_at": "2026-11-24T00:54:15.084863+00:00",
+  "generated_at": "2026-12-01T03:53:56.310358+00:00",
   "req_id": "ds-004"
 }
