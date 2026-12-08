@@ -10,6 +10,18 @@
       "score": 61.4,
       "source": "github"
     },
+    "gh:antonputra": {
+      "matched_skills": [
+        "python",
+        "kubernetes",
+        "aws"
+      ],
+      "name": "Anton Putra",
+      "profile_url": "https://github.com/antonputra",
+      "qualified": true,
+      "score": 72.9,
+      "source": "github"
+    },
     "gh:bregman-arie": {
       "matched_skills": [
         "python",
@@ -137,16 +149,6 @@
       "score": 61.4,
       "source": "github"
     },
-    "gh:rasbt": {
-      "matched_skills": [
-        "python"
-      ],
-      "name": "Sebastian Raschka",
-      "profile_url": "https://github.com/rasbt",
-      "qualified": true,
-      "score": 61.4,
-      "source": "github"
-    },
     "gh:shubhamsaboo": {
       "matched_skills": [
         "python"
@@ -168,6 +170,6 @@
       "source": "github"
     }
   },
-  "generated_at": "2026-12-01T03:53:41.843385+00:00",
+  "generated_at": "2026-12-08T02:59:36.157456+00:00",
   "req_id": "eng-backend-001"
 }
