@@ -136,7 +136,7 @@
       "name": "morluto",
       "profile_url": "https://github.com/morluto",
       "qualified": false,
-      "score": 51.3,
+      "score": 51.4,
       "source": "github"
     },
     "gh:panniantong": {
@@ -170,6 +170,6 @@
       "source": "github"
     }
   },
-  "generated_at": "2026-12-08T03:00:08.208032+00:00",
+  "generated_at": "2026-12-15T10:50:47.550984+00:00",
   "req_id": "eng-backend-onsite-001"
 }
